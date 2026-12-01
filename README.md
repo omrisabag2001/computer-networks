@@ -11,7 +11,7 @@ Three projects from the Computer Networks course at Ariel University (2024-25, g
 ## Traffic analysis
 
 `traffic_analysis.py` loads a Wireshark capture exported to CSV (`github_capture.csv`, a TLS session
-to github.com) and plots:
+to github.com) and plots the results below. This was a team project (3 students).
 
 - source vs. destination IP distribution
 - TCP flag distribution (SYN, ACK, PSH, FIN...)
